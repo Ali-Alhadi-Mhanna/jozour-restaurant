@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/jozour-restaurant/static/css/main.74ba6822.css",
+    "main.js": "/jozour-restaurant/static/js/main.36f29254.js",
+    "static/js/787.8d02966e.chunk.js": "/jozour-restaurant/static/js/787.8d02966e.chunk.js",
+    "static/media/aboutImage.png": "/jozour-restaurant/static/media/aboutImage.01884a6111a537f88cdd.png",
+    "static/media/mainImage.png": "/jozour-restaurant/static/media/mainImage.d8b2bfcd2a68bbf745ab.png",
+    "index.html": "/jozour-restaurant/index.html",
+    "main.74ba6822.css.map": "/jozour-restaurant/static/css/main.74ba6822.css.map",
+    "main.36f29254.js.map": "/jozour-restaurant/static/js/main.36f29254.js.map",
+    "787.8d02966e.chunk.js.map": "/jozour-restaurant/static/js/787.8d02966e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.74ba6822.css",
+    "static/js/main.36f29254.js"
+  ]
+}
